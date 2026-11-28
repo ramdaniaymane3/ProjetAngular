@@ -1,0 +1,8 @@
+<header>
+  <div>
+    <h2>Panier</h2>
+    <p>Articles dans le panier : {{ panier.articles().length }}</p>
+    <p>Total du panier : {{ panier.total() }} MAD</p>
+  </div>
+  <button type="button" (click)="panier.vider()">Vider le panier</button>
+</header>

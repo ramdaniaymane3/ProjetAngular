@@ -1,14 +1,13 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-import { MyComponent } from './my-component/my-component';
-import { TaskList } from './task-list/task-list';
+import { Component } from '@angular/core';
+import { Aside } from './components/aside/aside';
+import { Catalogue } from './components/catalogue/catalogue';
+import { Footer } from './components/footer/footer';
+import { Header } from './components/header/header';
 
 @Component({
-  imports: [RouterOutlet, MyComponent, TaskList],
+  imports: [Header, Aside, Catalogue, Footer],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',
 })
-export class App {
-  protected readonly title = signal('Firstprojet');
-}
+export class App {}
