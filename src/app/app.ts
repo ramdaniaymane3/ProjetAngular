@@ -1,13 +1,9 @@
 import { Component } from '@angular/core';
-import { Aside } from './components/aside/aside';
-import { Catalogue } from './components/catalogue/catalogue';
-import { Footer } from './components/footer/footer';
-import { Header } from './components/header/header';
+import { UserForm } from './user-form/user-form';
 
 @Component({
-  imports: [Header, Aside, Catalogue, Footer],
   selector: 'app-root',
-  styleUrl: './app.scss',
+  imports: [UserForm],
   templateUrl: './app.html',
 })
 export class App {}
