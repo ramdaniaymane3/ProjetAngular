@@ -1,0 +1,18 @@
+<section aria-labelledby="publications-title">
+  <h2 id="publications-title">Publications de l’API</h2>
+
+  @if (loading()) {
+    <p role="status">Chargement des publications…</p>
+  } @else if (error()) {
+    <p role="alert">Impossible de charger les publications. Rechargez la page pour réessayer.</p>
+  } @else {
+    @for (publication of publications(); track publication.id) {
+      <article>
+        <h3>{{ publication.title }}</h3>
+        <p>{{ publication.body }}</p>
+      </article>
+    } @empty {
+      <p>Aucune publication reçue.</p>
+    }
+  }
+</section>
